@@ -1,4 +1,4 @@
-# Nach jedem Push: testen, bauen und das fertige Paket als Branch "geprueft" ablegen.
+# Nach jedem Push: testen, bauen, in Apache prüfen und das fertige Paket als Branch "geprueft" ablegen.
 name: Paket
 on: { push: { branches: [main] } }
 permissions: { contents: write }
@@ -12,11 +12,13 @@ jobs:
       - run: npm ci
       - run: npm test
       # shortcut: die Schriften kommen beim Bauen von Google; scheitert das öfter, Schriftdateien ins Projekt legen
-      - run: npm run paket || npm run paket
+      - run: npm run build || npm run build
+      # eigene Kopie, damit die Prüfung (Passwortdatei) nichts im Paket hinterlässt
+      - run: cp -a out paket && sh test/apache.sh && sudo rm -rf out && mv paket out
       - name: Paket veröffentlichen
         env: { TOKEN: "${{ github.token }}" }
         run: |
-          cd paket
+          cd out
           git init -q
           git config user.name "GitHub Actions"
           git config user.email "actions@users.noreply.github.com"

@@ -15,7 +15,7 @@ function useSend(kind: Kind) {
   const send = async (data: Inquiry, website2: string) => {
     setState("busy");
     try {
-      const r = await fetch("/api/anfrage", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ kind, data, website2 }) });
+      const r = await fetch("/api/anfrage.php", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ kind, data, website2 }) });
       setState(r.ok ? "done" : r.status === 503 ? "unconfigured" : r.status === 429 ? "rate" : "error");
     } catch { setState("error"); }
   };

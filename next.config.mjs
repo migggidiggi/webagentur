@@ -1,4 +1,4 @@
 /** @type {import('next').NextConfig} */
-export default { poweredByHeader: false, devIndicators: false,
-  // Nur für das Server-Paket auf GitHub: fertige App samt benötigten Modulen.
-  ...(process.env.STANDALONE ? { output: "standalone", outputFileTracingRoot: import.meta.dirname } : {}) };
+// Fertige HTML-Dateien für ein normales Apache/PHP-Hosting. Bildgrössen erzeugt scripts/bilder.mjs.
+export default { output: "export", trailingSlash: true, devIndicators: false,
+  images: { loader: "custom", loaderFile: "./src/lib/image.ts", deviceSizes: [640, 1200, 2000], imageSizes: [384] } };

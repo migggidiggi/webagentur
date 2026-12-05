@@ -1,6 +1,9 @@
 node_modules
 .next
+/out
+/paket
+/public/f
+mail.config.php
 .env*
 !.env.example
 next-env.d.ts
-/paket

@@ -2,15 +2,14 @@
 
     npm install
     npm run build
-    npm start        # http://localhost:3100
+    npm start        # zeigt das fertige Paket: http://localhost:3100
     npm test
 
-Eine gebaute Seite verlangt ein Passwort. Auf diesem Computer ist sie durch `SITE_LOCKED=0` in `.env.local` offen.
-Infomaniak: siehe `DEPLOYMENT.md`.
+Die Website läuft als fertige HTML-Dateien mit einem PHP-Skript für die Formulare. Infomaniak und Login: siehe `DEPLOYMENT.md`.
 
 ## Vor dem Veröffentlichen
 1. `src/config/site.ts`: Name, E-Mail, Domain, Impressumsangaben.
-2. `.env.example` nach `.env.local` kopieren und den E-Mail-Versand (SMTP) eintragen.
+2. Auf dem Server `api/mail.config.php` für den E-Mail-Versand anlegen (`DEPLOYMENT.md`).
 3. Platzhalter in Impressum und Datenschutz ergänzen (gelb markiert) und rechtlich prüfen.
 4. Texte unter "Über uns" und Preise prüfen.
 5. Fotos in `public/fotos/` sind Platzhalter von Unsplash (Unsplash-Lizenz), keine Kundenprojekte. Durch eigene ersetzen; auf `garage-1` und `coiffeur-1` sind fremde Markennamen sichtbar.
