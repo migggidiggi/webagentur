@@ -9,7 +9,7 @@ https://github.com/settings/personal-access-tokens/new : nur Repository `webagen
 
 ## 2. Website im Infomaniak Manager
 Web Hosting → Seite hinzufügen → **normale Website (Apache/PHP)** mit Domain oder Subdomain.
-HTTPS-Zertifikat aktivieren und **HTTPS erzwingen** (sonst geht das Passwort unverschlüsselt über die Leitung).
+HTTPS-Zertifikat aktivieren. `einrichten.sh` fragt das Passwort nur über HTTPS ab; über http:// wird nur auf https:// gewechselt.
 
 ## 3. SSH-Konsole des Hostings
 Mit `ls -a` zuerst nachsehen: In diesem Ordner darf nichts liegen, das du behalten willst.

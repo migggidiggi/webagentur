@@ -19,7 +19,14 @@ cat > .htaccess <<END
 AuthType Basic
 AuthName "Studio"
 AuthUserFile "$dir/.htpasswd"
-Require valid-user
+# Passwort nur verschlüsselt abfragen; ohne HTTPS gibt es nichts als den Wechsel dorthin.
+<If "%{HTTPS} == 'on'">
+  Require valid-user
+</If>
+<Else>
+  Require all denied
+  ErrorDocument 403 "<script>location.protocol='https:'</script>Bitte die Adresse mit https:// aufrufen."
+</Else>
 Options -Indexes
 DirectoryIndex index.html
 ErrorDocument 404 /404.html
