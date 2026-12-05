@@ -12,10 +12,10 @@ Web Hosting → Seite hinzufügen → **normale Website (Apache/PHP)** mit Domai
 HTTPS-Zertifikat aktivieren und **HTTPS erzwingen** (sonst geht das Passwort unverschlüsselt über die Leitung).
 
 ## 3. SSH-Konsole des Hostings
-`DOMAIN` ersetzen. Mit `ls -a` zuerst nachsehen: In diesem Ordner darf nichts liegen, das du behalten willst.
+Mit `ls -a` zuerst nachsehen: In diesem Ordner darf nichts liegen, das du behalten willst.
 
 ```bash
-cd ~/sites/DOMAIN && ls -a
+cd ~/sites/studio.steeringlabs.ch && ls -a
 ```
 
 ```bash

@@ -21,6 +21,7 @@ AuthName "Studio"
 AuthUserFile "$dir/.htpasswd"
 Require valid-user
 Options -Indexes
+DirectoryIndex index.html
 ErrorDocument 404 /404.html
 RedirectMatch 404 /\.git
 RedirectMatch 404 \.sh\$
