@@ -5,6 +5,9 @@
     npm start        # http://localhost:3100
     npm test
 
+Eine gebaute Seite verlangt ein Passwort. Auf diesem Computer ist sie durch `SITE_LOCKED=0` in `.env.local` offen.
+Infomaniak: siehe `DEPLOYMENT.md`.
+
 ## Vor dem Veröffentlichen
 1. `src/config/site.ts`: Name, E-Mail, Domain, Impressumsangaben.
 2. `.env.example` nach `.env.local` kopieren und den E-Mail-Versand (SMTP) eintragen.
