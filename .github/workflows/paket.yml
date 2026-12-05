@@ -1,0 +1,25 @@
+# Nach jedem Push: testen, bauen und das fertige Paket als Branch "geprueft" ablegen.
+name: Paket
+on: { push: { branches: [main] } }
+permissions: { contents: write }
+jobs:
+  paket:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm test
+      # shortcut: die Schriften kommen beim Bauen von Google; scheitert das öfter, Schriftdateien ins Projekt legen
+      - run: npm run paket || npm run paket
+      - name: Paket veröffentlichen
+        env: { TOKEN: "${{ github.token }}" }
+        run: |
+          cd paket
+          git init -q
+          git config user.name "GitHub Actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A -f
+          git commit -q -m "Paket zu $GITHUB_SHA"
+          git push -q --force "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY.git" HEAD:refs/heads/geprueft

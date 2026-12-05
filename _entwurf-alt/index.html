@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Webseiten für Unternehmen: Design und Umsetzung</title>
+<meta name="description" content="Webseiten für Unternehmen, mit eigenem Design für jede Branche. Beispiele ansehen und unverbindlich anfragen.">
+<style>
+:root{--bg:#f7f6f2;--ink:#15171a;--muted:#565b63;--line:#dcd9d0;--accent:#0b6b50;--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.6 "Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink);overflow-wrap:break-word}
+a{color:inherit}
+.wrap{max-width:1160px;margin:auto;padding:0 24px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:72px;flex-wrap:wrap}
+.logo{font-weight:700;text-decoration:none;font-size:19px}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{text-decoration:none;padding:10px 0}
+nav a:hover{text-decoration:underline;text-underline-offset:6px}
+section{padding:88px 0;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(34px,6vw,68px);line-height:1.08;letter-spacing:-.03em;max-width:20ch;hyphens:auto}
+h2{font-size:clamp(28px,4vw,44px);line-height:1.15;letter-spacing:-.02em;margin-bottom:32px}
+h3{font-size:20px;margin-bottom:6px}
+p.lead{font-size:20px;color:var(--muted);max-width:52ch;margin:24px 0 32px}
+.btn{display:inline-block;background:var(--accent);color:#fff;border:0;border-radius:8px;padding:14px 24px;font-family:inherit;font-size:16px;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer;transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.btn.ghost{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink);margin-left:8px}
+.grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.card p{color:var(--muted)}
+.demo{text-decoration:none;padding:0;overflow:hidden;display:block;transition:transform .15s,box-shadow .15s}
+.demo:hover{transform:translateY(-2px);box-shadow:0 12px 30px #0000001c}
+.shot{aspect-ratio:4/3;overflow:hidden;position:relative;border-bottom:1px solid var(--line)}
+.shot iframe{width:1200px;height:900px;border:0;transform-origin:0 0;pointer-events:none;position:absolute}
+.demo div:last-child{padding:18px 24px}
+ol{list-style:none;counter-reset:s}
+ol li{counter-increment:s}
+ol li::before{content:counter(s);display:block;font-size:44px;font-weight:700;color:var(--accent)}
+form{display:grid;gap:16px;max-width:640px}
+label{display:grid;gap:6px;font-weight:600}
+input,select,textarea{font:inherit;padding:12px;border:1px solid #8d9096;border-radius:8px;background:#fff;width:100%}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+form .btn{justify-self:start}
+footer{padding:32px 0;color:var(--muted)}
+@media(max-width:520px){.btn.ghost{margin:12px 0 0}section{padding:56px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#">Dein Studio</a>
+  <nav aria-label="Hauptmenü"><a href="#angebot">Angebot</a><a href="#designs">Designs</a><a href="#ablauf">Ablauf</a><a href="#anfrage">Anfrage</a></nav>
+</div></header>
+<main>
+<section><div class="wrap">
+  <h1>Webseiten für Unternehmen, passend zur Branche</h1>
+  <p class="lead">Ob Café, Handwerk oder Praxis: Jede Firma bekommt ein eigenes Design, das auf Handy und Computer funktioniert.</p>
+  <a class="btn" href="#anfrage">Webseite anfragen</a><a class="btn ghost" href="#designs">Designs ansehen</a>
+</div></section>
+
+<section id="angebot"><div class="wrap">
+  <h2>Was ich anbiete</h2>
+  <div class="grid">
+    <div class="card"><h3>Neue Firmen-Webseite</h3><p>Von der ersten Idee bis zur fertigen Seite mit deinem Logo, deinen Texten und Fotos.</p></div>
+    <div class="card"><h3>Neues Design</h3><p>Deine bestehende Webseite bekommt einen frischen Auftritt und eine klare Struktur.</p></div>
+    <div class="card"><h3>Einzelne Aktionsseite</h3><p>Eine Seite für ein Event, ein Produkt oder eine Eröffnung.</p></div>
+    <div class="card"><h3>Anfrage-Formular</h3><p>Besucher melden sich direkt über deine Seite bei dir.</p></div>
+    <div class="card"><h3>Fürs Handy gebaut</h3><p>Die Seite passt sich an Handy, Tablet und Computer an.</p></div>
+    <div class="card"><h3>Änderungen und Pflege</h3><p>Neue Preise, Öffnungszeiten oder Bilder werden nachgetragen.</p></div>
+  </div>
+</div></section>
+
+<section id="designs"><div class="wrap">
+  <h2>Sechs Beispiel-Designs</h2>
+  <div class="grid" id="demos"></div>
+</div></section>
+
+<section id="ablauf"><div class="wrap">
+  <h2>So läuft ein Auftrag ab</h2>
+  <ol class="grid">
+    <li><h3>Anfrage</h3><p>Du beschreibst kurz deine Firma und was die Seite können soll.</p></li>
+    <li><h3>Entwurf</h3><p>Du siehst ein erstes Design und sagst, was anders sein soll.</p></li>
+    <li><h3>Veröffentlichung</h3><p>Nach deiner Freigabe geht die Seite online.</p></li>
+  </ol>
+</div></section>
+
+<section id="anfrage"><div class="wrap">
+  <h2>Webseite anfragen</h2>
+  <form id="form">
+    <label>Name<input name="Name" required autocomplete="name"></label>
+    <label>E-Mail<input name="E-Mail" type="email" required autocomplete="email"></label>
+    <label>Firma<input name="Firma" autocomplete="organization"></label>
+    <label>Gewünschtes Design<select name="Design" id="design"><option>Noch offen</option></select></label>
+    <label>Was soll die Webseite können?<textarea name="Nachricht" rows="5" required></textarea></label>
+    <button class="btn" type="submit">Anfrage als E-Mail öffnen</button>
+    <p>Dein E-Mail-Programm öffnet sich mit der fertigen Nachricht. Gesendet wird sie erst, wenn du dort auf Senden klickst.</p>
+  </form>
+</div></section>
+</main>
+<footer><div class="wrap">Dein Studio · Webseiten für Unternehmen</div></footer>
+
+<script>
+const EMPFAENGER = 'kontakt@deinstudio.example'; // TODO: echte Adresse eintragen
+const DEMOS = [
+  ['cafe','Café Morgenrot','Gastronomie: warm und gemütlich'],
+  ['schreinerei','Schreinerei Holzweg','Handwerk: kräftig und direkt'],
+  ['praxis','Praxis Lindenhof','Gesundheit: hell und ruhig'],
+  ['kanzlei','Keller & Roth','Anwaltskanzlei: klassisch und seriös'],
+  ['fitness','Pulswerk','Fitness: dunkel und laut'],
+  ['software','Taktplan','Software: modern und technisch']
+];
+const grid = document.getElementById('demos'), select = document.getElementById('design');
+const fit = new ResizeObserver(es => es.forEach(e => e.target.firstChild.style.transform = `scale(${e.contentRect.width / 1200})`));
+for (const [id, name, art] of DEMOS) {
+  grid.insertAdjacentHTML('beforeend', `<a class="card demo" href="beispiele/${id}.html"><div class="shot"><iframe src="beispiele/${id}.html" title="Vorschau ${name}" tabindex="-1" aria-hidden="true" loading="lazy"></iframe></div><div><h3>${name}</h3><p>${art}</p></div></a>`);
+  fit.observe(grid.lastElementChild.firstChild);
+  select.add(new Option(name, name));
+}
+const wanted = DEMOS.find(d => d[0] === new URLSearchParams(location.search).get('design'));
+if (wanted) select.value = wanted[1];
+document.getElementById('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const body = [...new FormData(e.target)].map(([k, v]) => `${k}: ${v}`).join('\n');
+  location.href = `mailto:${EMPFAENGER}?subject=${encodeURIComponent('Anfrage Webseite')}&body=${encodeURIComponent(body)}`;
+});
+</script>
+</body>
+</html>
