@@ -1,19 +1,12 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Assemble, Count, Cta, Marquee, Title, Words } from "@/components/fx";
+import { Assemble, Cta, Marquee, Title, Words } from "@/components/fx";
+import { Facts } from "@/components/Proof";
 import { P } from "@/components/Legal";
-import { packages } from "@/config/pricing";
-import { process, projects } from "@/config/content";
 import { site } from "@/config/site";
 
 export const metadata: Metadata = { title: "Über uns", description: `So arbeitet ${site.name}: persönlich, klar und mit Gestaltung, die zu deinem Betrieb passt.`, alternates: { canonical: "/ueber-uns" } };
 
-const facts: [number, string, string, string][] = [
-  [projects.length, "", "Designkonzepte", "Eigene Welten für acht Branchen, jede mit eigener Schrift und eigenem Aufbau."],
-  [process.length, "", "Schritte bis online", "Vom Erstgespräch bis zur Veröffentlichung, jederzeit nachvollziehbar."],
-  [packages.length, "", "Pakete", "Starter, Business und Premium, mit Preis vor Beginn der Arbeit."],
-  [Math.min(...packages.map((p) => p.price)), "ab CHF ", "Einstiegspreis", "Eine saubere Onepage-Website, fair und transparent gerechnet."],
-];
 const values = [
   ["Klarheit", "Du verstehst, was wir tun, was es kostet und was als Nächstes passiert. Ohne Fachchinesisch."],
   ["Handwerk", "Schrift, Abstände, Tempo: Wir kümmern uns um Details, die man erst bemerkt, wenn sie fehlen."],
@@ -40,11 +33,7 @@ export default function Page() {
 
     <section className="section"><div className="wrap">
       <div className="grid12 items-end gap-y-8"><p className="eyebrow col-span-12 justify-self-start text-silver">In Zahlen</p><Title className="col-span-12 lg:col-span-8">Was du *prüfen* kannst.</Title></div>
-      <div data-line className="mt-14 h-px bg-paper/60" />
-      <dl data-stagger className="grid sm:grid-cols-2 lg:grid-cols-4">{facts.map(([n, pre, t, d]) => <div key={t} className="border-b border-line py-10 sm:pr-8">
-        <dt className="text-sm uppercase tracking-[.2em] text-mute">{t}</dt>
-        <dd><span className="mt-6 block text-[clamp(3.4rem,6vw,6rem)] font-[450] leading-none tracking-[-.05em]">{pre && <span className="accent mr-2 text-[.4em] tracking-normal">{pre}</span>}<Count to={n} /></span><span className="mt-4 block text-mute">{d}</span></dd>
-      </div>)}</dl>
+      <Facts />
     </div></section>
 
     <section className="section light"><div className="wrap grid12 gap-y-10">

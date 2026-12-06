@@ -77,13 +77,13 @@ export function Why() {
       <div data-wipe className="relative col-span-12 aspect-[4/5] overflow-hidden sm:col-span-7 lg:col-span-5 lg:mt-10"><div data-speed="7" className="absolute -inset-y-[10%] inset-x-0"><Image src="/fotos/garten-1.jpg" alt="Sorgfältig gesetzte Steinstufen in einem Garten" fill sizes="(max-width: 1023px) 100vw, 40vw" className="object-cover" /></div></div>
       <div className="col-span-12 self-end lg:col-span-6 lg:col-start-7"><p className="text-[clamp(1.35rem,2.4vw,2.2rem)] leading-snug tracking-[-.02em]">Wir sind eine Webagentur aus der Schweiz für Betriebe jeder Grösse, vom Coiffeursalon bis zum Bauunternehmen. <em className="accent">Wir hören zuerst zu</em> und gestalten danach.</p><p className="lead mt-6 text-stone">Du hast eine Ansprechperson, bekommst verständliche Antworten und bezahlst nur, was dein Auftritt wirklich braucht.</p><div className="mt-8"><Cta href="/ueber-uns" variant="btn-line">Mehr über uns</Cta></div></div>
     </div>
-    <ul className="mt-24 border-t border-ink">{reasons.map(([t, d]) => <li key={t} className="grid12 items-baseline gap-y-2 border-b border-line py-7"><h3 className="col-span-12 text-2xl font-[450] tracking-[-.03em] sm:text-4xl md:col-span-6">{t}</h3><p className="col-span-12 text-stone md:col-span-5 md:col-start-8">{d}</p></li>)}</ul>
+    <ul data-rows className="mt-24 border-t border-ink">{reasons.map(([t, d]) => <li key={t} className="grid12 items-baseline gap-y-2 border-b border-line py-7"><h3 className="col-span-12 text-2xl font-[450] tracking-[-.03em] sm:text-4xl md:col-span-6">{t}</h3><p className="col-span-12 text-stone md:col-span-5 md:col-start-8">{d}</p></li>)}</ul>
   </div></section>;
 }
 
 export function Faq() {
   return <section id="fragen" className="section"><div className="wrap grid12 gap-y-12">
     <h2 className="col-span-12 text-4xl font-[450] leading-[1.04] tracking-[-.04em] sm:text-5xl lg:col-span-4">Website erstellen lassen: <em className="accent">häufige Fragen</em></h2>
-    <div className="col-span-12 border-t border-line lg:col-span-7 lg:col-start-6">{faq.map(([q, a]) => <details key={q} className="group border-b border-line"><summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-7 text-lg sm:text-2xl sm:tracking-[-.02em] [&::-webkit-details-marker]:hidden">{q}<Plus strokeWidth={1.25} className="shrink-0 text-silver transition-transform duration-500 ease-lux group-open:rotate-45" /></summary><p className="max-w-xl pb-8 pr-10 text-mute">{a}</p></details>)}</div>
+    <div data-rows className="col-span-12 border-t border-line lg:col-span-7 lg:col-start-6">{faq.map(([q, a]) => <details key={q} className="group border-b border-line"><summary className="flex cursor-pointer list-none items-center justify-between gap-6 py-7 text-lg sm:text-2xl sm:tracking-[-.02em] [&::-webkit-details-marker]:hidden">{q}<Plus strokeWidth={1.25} className="shrink-0 text-silver transition-transform duration-500 ease-lux group-open:rotate-45" /></summary><p className="max-w-xl pb-8 pr-10 text-mute">{a}</p></details>)}</div>
   </div></section>;
 }

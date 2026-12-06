@@ -88,6 +88,8 @@ export function Scenes() {
       });
       each("[data-words]", (el) => gsap.fromTo(el.querySelectorAll("[data-w]"), { opacity: 0.14 }, { opacity: 1, stagger: 0.12, ease: "none", scrollTrigger: { trigger: el, start: "top 80%", end: "bottom 50%", scrub: 0.5 } }));
       if (lite()) return;
+      // Listenzeilen gleiten einzeln und zeitlich an das Scrollen gekoppelt herein
+      each("[data-rows]", (el) => [...el.children].forEach((c) => gsap.fromTo(c, { opacity: 0, x: -60, rotateZ: -1.5 }, { opacity: 1, x: 0, rotateZ: 0, ease: "power3.out", scrollTrigger: scrub(c, "top 95%", "top 70%") })));
       // Karten fächern sich beim Scrollen aus einer schrägen Lage auf
       each("[data-fan]", (el) => [...el.children].forEach((c, i, a) => { const m = i - (a.length - 1) / 2;
         gsap.fromTo(c, { rotate: m * 8, rotateY: m * -22, xPercent: m * 16, yPercent: 30 + Math.abs(m) * 10, opacity: 0, transformPerspective: 1200 }, { rotate: 0, rotateY: 0, xPercent: 0, yPercent: 0, opacity: 1, ease: "none", scrollTrigger: scrub(el, "top 95%", "top 30%") }); }));
