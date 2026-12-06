@@ -109,7 +109,7 @@ export function Cta({ href, children, variant = "", className = "" }: { href: st
 }
 
 /** Überschrift, deren Wörter beim Erscheinen aus einer Maske steigen. *Wort* wird als Serifen-Akzent gesetzt. */
-export function Title({ children, className = "", as: Tag = "h2", style }: { children: string; className?: string; as?: "h2" | "h3"; style?: React.CSSProperties }) {
+export function Title({ children, className = "", as: Tag = "h2", style }: { children: string; className?: string; as?: "h1" | "h2" | "h3"; style?: React.CSSProperties }) {
   const [el, setEl] = useState<HTMLHeadingElement | null>(null);
   useEffect(() => {
     if (!el || el.getBoundingClientRect().top < innerHeight) return;
