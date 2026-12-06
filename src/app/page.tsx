@@ -23,6 +23,6 @@ const ld = [
 export default function Home() {
   return <main id="inhalt">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld).replace(/</g, "\\u003c") }} />
-    <Hero /><Services /><Portfolio /><Industries /><Transform /><Compare /><Pricing /><Band /><Process /><Why /><Analysis /><Faq /><Configurator />
+    <Hero /><Services /><Portfolio /><Why /><Industries /><Transform /><Compare /><Pricing /><Band /><Process /><Analysis /><Faq /><Configurator />
   </main>;
 }

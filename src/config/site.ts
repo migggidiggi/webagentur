@@ -16,6 +16,6 @@ export const site = {
 };
 
 export const nav = [
-  ["Startseite", "start"], ["Leistungen", "leistungen"], ["Referenzen", "referenzen"], ["Branchen", "branchen"],
-  ["Preise", "preise"], ["Über uns", "ueber-uns"], ["Kontakt", "kontakt"],
+  ["Startseite", "start"], ["Leistungen", "leistungen"], ["Referenzen", "referenzen"], ["Über uns", "ueber-uns"],
+  ["Branchen", "branchen"], ["Preise", "preise"], ["Kontakt", "kontakt"],
 ] as const;
