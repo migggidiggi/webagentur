@@ -3,6 +3,7 @@ import { Transform } from "@/components/Transform";
 import { Compare } from "@/components/Compare";
 import { Analysis, Configurator } from "@/components/Forms";
 import { Hero } from "@/components/Hero";
+import { Marquee } from "@/components/fx";
 import { Industries } from "@/components/Industries";
 import { Portfolio } from "@/components/Portfolio";
 import { Band, Faq, Pricing, Process, Why } from "@/components/Sections";
@@ -23,6 +24,6 @@ const ld = [
 export default function Home() {
   return <main id="inhalt">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld).replace(/</g, "\\u003c") }} />
-    <Hero /><Services /><Portfolio /><Why /><Industries /><Transform /><Compare /><Pricing /><Band /><Process /><Analysis /><Faq /><Configurator />
+    <Hero /><Marquee items={["Webdesign", "Redesign", "Online-Shops", "Suchmaschinen", "Betreuung"]} /><Services /><Portfolio /><Why /><Industries /><Transform /><Compare /><Pricing /><Band /><Process /><Analysis /><Faq /><Configurator />
   </main>;
 }

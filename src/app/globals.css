@@ -105,6 +105,18 @@ html[data-lite] body::after { display: none; }
 .sweep:hover::before { transform: scaleY(1); transform-origin: top; }
 .sweep:hover p { color: var(--color-ink); }
 
+/* Textband, schwebende Farbflächen, drehendes Siegel */
+.marquee { animation: marquee 38s linear infinite; }
+.marquee:hover { animation-play-state: paused; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+.aurora { position: relative; isolation: isolate; overflow: hidden; background: var(--color-coal); }
+.aurora::before, .aurora::after { content: ""; position: absolute; z-index: -1; width: 70%; aspect-ratio: 1; border-radius: 50%; filter: blur(48px); opacity: .85; animation: drift 14s ease-in-out infinite alternate; }
+.aurora::before { left: -15%; top: -25%; background: radial-gradient(closest-side, var(--color-blue), transparent); }
+.aurora::after { right: -20%; bottom: -35%; background: radial-gradient(closest-side, #8b3dff, transparent); animation-delay: -7s; animation-duration: 18s; }
+@keyframes drift { to { transform: translate(28%, 22%) scale(1.25); } }
+.seal { animation: spin 16s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
 html[data-motion="off"] *, html[data-motion="off"] *::before, html[data-motion="off"] *::after { animation: none !important; transition-duration: 0s !important; }
 html[data-motion="off"] .title-wait .word > span { transform: none; }
 html[data-motion="off"] .reveal-wait { opacity: 1; transform: none; }

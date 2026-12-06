@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Fraunces, Instrument_Serif, Inter_Tight, Oswald, Playfair_Display } from "next/font/google";
-import { Footer, Header } from "@/components/Chrome";
-import { MotionProvider } from "@/components/Motion";
+import { Footer, Header, Seal } from "@/components/Chrome";
+import { MotionNotice, MotionProvider } from "@/components/Motion";
 import { motionScript } from "@/lib/motion";
 import { Effects } from "@/components/fx";
 import { site } from "@/config/site";
@@ -29,7 +29,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     <head><script dangerouslySetInnerHTML={{ __html: motionScript }} /></head>
     <body>
       <a href="#inhalt" className="fixed left-3 top-3 z-[100] -translate-y-24 bg-blue px-4 py-3 text-white focus:translate-y-0">Zum Inhalt springen</a>
-      <MotionProvider><Effects /><Header />{children}<Footer /></MotionProvider>
+      <MotionProvider><Effects /><Header />{children}<Footer /><Seal /><MotionNotice /></MotionProvider>
     </body>
   </html>;
 }

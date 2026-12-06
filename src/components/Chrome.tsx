@@ -96,3 +96,12 @@ export function Footer() {
     <p className="wrap mt-16 border-t border-line pt-6 text-sm text-mute">© {new Date().getFullYear()} {site.name}. Alle gezeigten Projekte sind Designkonzepte mit erfundenen Marken. Fotos: Unsplash.</p>
   </footer>;
 }
+
+/** Drehendes Siegel unten rechts, führt zum Erstgespräch. */
+export function Seal() {
+  return <Link href="/#kontakt" aria-label="Erstgespräch anfragen" className="fixed bottom-6 right-6 z-[60] hidden size-28 place-items-center rounded-full bg-paper text-ink shadow-2xl transition-transform duration-500 ease-lux hover:scale-110 md:grid">
+    <svg viewBox="0 0 120 120" aria-hidden className="seal absolute inset-0"><defs><path id="ring" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0" /></defs>
+      <text fontSize="11.5" letterSpacing="3.2" fill="currentColor" className="uppercase"><textPath href="#ring">Erstgespräch · kostenlos · unverbindlich ·</textPath></text></svg>
+    <span aria-hidden className="text-2xl">↗</span>
+  </Link>;
+}
